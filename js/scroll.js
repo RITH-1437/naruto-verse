@@ -323,7 +323,7 @@
     const jutsu = c.jutsu.map((j, i) => {
       const color = WORLD.natures[j[1]] || "#6B5B45";
       return `<div class="jutsu-item" data-jutsu="${i}" role="button" tabindex="0" title="Perform in full-screen preview">
-        <span class="nature-badge" style="background:${color}">${escapeHtml(j[1])}</span>
+        <span class="nature-badge" style="color:${color}">${escapeHtml(j[1])}</span>
         <span><span class="jutsu-name">${escapeHtml(j[0])}</span>
         <span class="jutsu-type">${escapeHtml(j[2])}</span></span></div>`;
     }).join("");

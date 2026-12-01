@@ -368,7 +368,7 @@
     const jutsu = skillsOf(c).map((j, i) => {
       const color = WORLD.natures[j[1]] || "#6B5B45";
       return `<button class="pv-jutsu${j[1] === "Weapon" ? " is-weapon" : ""}" data-jutsu="${i}" title="${esc(j[2])}">
-        <span class="pv-nature" style="background:${color}">${esc(j[1])}</span>${esc(j[0])}</button>`;
+        <span class="pv-nature" style="color:${color}">${esc(j[1])}</span>${esc(j[0])}</button>`;
     }).join("");
     return `
       <div class="pv-info">
@@ -411,7 +411,7 @@
     stage.classList.add("casting", `pv-k-${kind}`);
     if (kind === "earth" || kind === "lightning" || kind === "burst") stage.classList.add("shake");
     if (kind === "bijuudama") setTimeout(() => stage._castId === castId && stage.classList.add("shake", "big-shake"), 1100);
-    banner.innerHTML = `<span class="pv-nature" style="background:${col}">${esc(nature)}</span>${esc(name)}<small>${esc(type)}</small>`;
+    banner.innerHTML = `<span class="pv-nature" style="color:${col}">${esc(nature)}</span>${esc(name)}<small>${esc(type)}</small>`;
     banner.classList.add("show");
     document.querySelectorAll(".pv-jutsu, .jutsu-item").forEach((b) => b.classList.toggle("active", Number(b.dataset.jutsu) === i));
 
