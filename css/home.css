@@ -125,8 +125,8 @@ a.ink-btn.accent, .ink-btn.accent { color: var(--red); }
   position: relative; display: flex; flex-direction: column; min-width: 0; width: 100%; text-align: left;
   padding: 0; border: 2px solid var(--ink); border-radius: 6px; overflow: hidden;
   font: inherit; cursor: pointer;
-  background: #FBF4E2; color: var(--ink);
-  box-shadow: 4px 4px 0 rgba(43,33,24,.55);
+  background: linear-gradient(180deg, #FDF7E8 0%, #F5EBD0 100%); color: var(--ink);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .65), 4px 4px 0 rgba(43,33,24,.55), 0 12px 24px -12px rgba(43,33,24,.35);
   transition: transform .18s ease, box-shadow .18s ease;
   animation: cardIn .45s ease backwards; animation-delay: calc(var(--i, 0) * 35ms);
 }
@@ -140,7 +140,8 @@ a.ink-btn.accent, .ink-btn.accent { color: var(--red); }
 .s-art {
   position: relative; display: block; aspect-ratio: 4 / 5; overflow: hidden;
   background:
-    radial-gradient(ellipse at 50% 70%, color-mix(in srgb, var(--c) 50%, transparent), transparent 65%),
+    radial-gradient(ellipse at 50% 66%, color-mix(in srgb, var(--c) 52%, transparent), transparent 66%),
+    radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(160, 125, 72, .22) 100%),
     linear-gradient(180deg, #F7EED6, #E4D3AC);
   border-bottom: 2px solid var(--ink);
 }
