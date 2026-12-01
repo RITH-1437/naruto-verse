@@ -94,6 +94,7 @@
   .tl-card { padding: 12px 14px 14px; }
   .tl-title { font-size: 19px; }
   .tl-era-title small { margin-left: 0; width: 100%; }
+  .tl-filter { min-height: 44px; display: inline-flex; align-items: center; }
 }
 @media (max-width: 360px) {
   .tl-filter { padding: 6px 11px; font-size: 12px; }

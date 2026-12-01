@@ -8,7 +8,7 @@
   --paper-3: #DCC69C;
   --ink: #2B2118;
   --ink-soft: #5A4A38;
-  --ink-faint: #8B7759;
+  --ink-faint: #64533C;
   --gold: #C9922B;
   --red: #B4482E;
   --purple: #7B3B6B;
@@ -693,7 +693,9 @@ span.result-avatar.weapon-glyph { font-size: 14px; border-color: #5A5A66; }
   .header-titles p { letter-spacing: 1px; font-size: 9px; }
   .tool-row { gap: 10px; }
   .tool-label { display: none; }
-  .ink-btn { font-size: 11px; padding: 7px 9px; }
+  .ink-btn { font-size: 11px; padding: 7px 9px; min-height: 38px; }
+  .chip { min-height: 40px; display: inline-flex; align-items: center; }
+  .view-seg button { min-height: 40px; }
   .switch-text { font-size: 10px; }
   .drawer { width: 100vw; }
 }
